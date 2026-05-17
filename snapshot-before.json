@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "agent": "claude-code",
+  "timestamp": "2026-05-17T10:00:00Z",
+  "session_id": "session-001",
+  "memory": {
+    "working": [
+      {
+        "id": "mem-001",
+        "key": "project_name",
+        "value": "agent-diff",
+        "created_at": "2026-05-17T10:00:00Z"
+      }
+    ],
+    "longterm": [],
+    "shortterm": []
+  },
+  "tool_history": [
+    {
+      "tool": "read",
+      "input": {"path": "src/main.rs"},
+      "output": {"lines": 50},
+      "timestamp": "2026-05-17T10:00:00Z",
+      "success": true
+    }
+  ],
+  "context_window": {
+    "used": 45000,
+    "limit": 200000
+  },
+  "metadata": {}
+}

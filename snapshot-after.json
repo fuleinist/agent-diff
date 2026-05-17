@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "agent": "claude-code",
+  "timestamp": "2026-05-17T10:30:00Z",
+  "session_id": "session-001",
+  "memory": {
+    "working": [
+      {
+        "id": "mem-001",
+        "key": "project_name",
+        "value": "agent-diff"
+      },
+      {
+        "id": "mem-002",
+        "key": "feature_added",
+        "value": "diff engine"
+      }
+    ],
+    "longterm": [],
+    "shortterm": []
+  },
+  "tool_history": [
+    {
+      "tool": "read",
+      "input": {"path": "src/main.rs"},
+      "output": {"lines": 50},
+      "timestamp": "2026-05-17T10:00:00Z",
+      "success": true
+    },
+    {
+      "tool": "write",
+      "input": {"path": "src/diff.rs", "content": "..."},
+      "output": {"bytes": 1200},
+      "timestamp": "2026-05-17T10:30:00Z",
+      "success": true
+    }
+  ],
+  "context_window": {
+    "used": 52000,
+    "limit": 200000
+  },
+  "metadata": {}
+}
